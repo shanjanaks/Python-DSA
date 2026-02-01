@@ -1,0 +1,25 @@
+n= int (input())
+array = [int(input())for _ in range(n)]
+mp = {}
+max_freq = float('-inf')
+max_ele = None
+min_freq = float('inf')
+min_ele = None 
+for num in array:
+    mp[num] = mp.get(num,0)+1
+# if the key already exists in the dictionary it increaments the value by 1 or it adds the new key and gives the value as 1 
+# we use num because dictionary does not support array ie list 
+for num,freq in mp.items():
+#mp.items() returns values like (1,2)(3,2)(4,5)
+#so here why num, freq? as the mp.items returns values as pairs , this will take up like 
+#(1,2)1-num 2-freq
+    if max_freq <= freq:
+        max_freq = freq
+        max_ele = num
+    if min_freq >= freq:
+        min_freq = freq
+        min_ele = num
+print (min_ele)
+
+   
+ 

@@ -1,0 +1,14 @@
+#Count all the (i,j) pairs such that b[i] + b[j] == k (count of such pairs)[i<j]
+
+n = int(input())
+array = [int(input())for _ in range(n)]
+k = int (input())
+mp ={}
+count = 0
+for num in array:
+    diff = k - num 
+    if diff in mp:
+        count += 1
+print(count)
+
+

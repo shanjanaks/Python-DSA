@@ -1,0 +1,15 @@
+n = int(input())
+array = [int(input()) for _ in range(n)]
+q = int(input())
+query = [int(input()) for _ in range(q)]
+for i in range (0,q):
+    count = 0
+    for j in range (0,n):
+        if array[j] == query[i]:
+            count +=1
+    print(count)
+
+    
+#Brute force method 
+# Time Complexity = O(N*Q)
+# space complexity = O(1)

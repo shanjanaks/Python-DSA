@@ -1,0 +1,27 @@
+def Equal_num_k_hashmap(array , k , n):
+    mp ={}
+    for i,num in enumerate(array):
+# enumerate is a function which gives both key and value pair 
+        if num in mp and i - mp[num] <= k:
+#here mp[num] is the index value of the num in mp 
+            return True
+        mp[num] = i
+    return False
+
+def main():
+    n=int(input())
+    array = [int(input())for _ in range(n)]
+    k = int(input())
+    if Equal_num_k_hashmap(array,k,n):
+        print("There is a two equal number within distance",k)
+    else:
+        print("There is no equal number present within the distance",k)
+
+main()
+
+
+ 
+  
+ 
+
+
